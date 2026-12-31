@@ -1,5 +1,5 @@
 {
-  "version": "2.7.0.0.0",
+  "version": "2.8.0.0.0",
   "review": "0",
   "programs": [
     {
@@ -76,7 +76,7 @@
     "openad": "ca-app-pub-5272462489798237/2128896934"
   },
   "buffering_timeout": 15,
-  "player_user_agent": "VideoPlayer Lavf/57.83.100 Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15",
+  "player_user_agent": "Mozilla/5.0 (Linux; Android 15; REA-AN00 Build/HONORREA-AN00; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/159.0.8154.107 Mobile Safari/537.36 diashizhb LT-APP/48/517/YM-RT/",
   "hack_way_enabled": 1,
   "cookie_enabled": 1,
   "cookie_key": "models",
